@@ -1,0 +1,7 @@
+@import '../node_modules/@syncfusion/ej2-material3-theme/styles/pdfviewer/index.css';
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2933;
+}
